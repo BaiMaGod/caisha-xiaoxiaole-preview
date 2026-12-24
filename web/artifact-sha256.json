@@ -1,7 +1,7 @@
 {
   "version": 1,
   "files": {
-    "assets/web-entry-CeoeCr96.js": "ef44577cd9d915d65f8160de6772ead5cf7fc370aaa8cb2c320b4070d3fde2e7",
+    "assets/web-entry-sIIqVz4D.js": "ec7a62c3d8140910022db10b4bf8e6304ef6d939091dec787f70c684168ece85",
     "audio/clear-roulette-fast-v2.mp3": "38dbe56733d0f6dd7956b6a7cef4ad23fcb801d7c4bff87554d083b8b9b67bf4",
     "audio/clear-roulette-fast.mp3": "36765ef1ffeddfeb0cf78859fca2ac126c67626122db07dcc0b176f83735be48",
     "audio/MUSIC-CREDITS.txt": "f7a7b795c3ff8c13b0186acf7e25d75ce735e14791dbe6ae8d7e38bb752d54af",
@@ -11,8 +11,8 @@
     "audio/reward-perfect.mp3": "50ec47bb56019dcb0420df73a884271d27d48e4ed3f53fb97cd3847cfce6079a",
     "audio/reward-unbelievable.mp3": "b74a6e87eeb0ab3a5f5f90e66f82fa9d2da6b9182bc95d6bec7860280ae943e6",
     "audio/solo-acoustic-3.mp3": "ba6f3e1c034dc6816061494071d09ce734c4674a59929e3765d83d7a849b5cbd",
-    "build-info.json": "2a3c0f1ebd2d4dc7a76285a2752c523379219984735b274d99f6e22e12cadbba",
-    "canvas-preview.html": "23a10b038b4161253c1c9bed07c2b3d4f80958a7c1daa19618ee5b20e471277d",
+    "build-info.json": "abbf7a34ade0e57e47094a38c2c650919154aa8896ed81ff2f5c932ba7bb6ab8",
+    "canvas-preview.html": "50d752393796e36e57a2431c5c86b6e5254f4d603059714e217c0b36d668d5dd",
     "images/approved-ui/back-arrow-pastel-sand.webp": "073894bc497fd0902e76cc2fd44ee39d58a4a0917bb5c8346284583dbd7ad1ff",
     "images/approved-ui/back-arrow-rainbow-sand.webp": "4333b690608bac5266fa6d0f0a604cd3b4ae5790b1d86b8950c7288acfa22e68",
     "images/approved-ui/background-level.webp": "43b704135a58194d4cf69efb15b994a835e3db7d06bed463c76ea2dc715aceb3",
@@ -43,6 +43,11 @@
     "images/approved-ui/reward-home-tiles.webp": "2b44039540a88778a6064a63ea73d18359a70eb60034b0b0e2685b3b09776ea1",
     "images/approved-ui/star-empty.png": "65e85ff16279bb0a4779a0b12a9581fd579fe5ed3afd3e881e3cfcec9493c69d",
     "images/approved-ui/star-filled.png": "e70b8d8b90aab88c326d45c7f7b66791c7f847846dde558ad3b00ba02c77f08e",
+    "images/artwork/frame.webp": "3cf5eb6f8b568ec5870f264bc33179aeaaf5dcfee25122e542055c165bed22db",
+    "images/artwork/icons.webp": "ccd8d6ad30ee0c5eeb6df98c58b811efadd8d61d18ba8956bdb6791a360a3da9",
+    "images/artwork/replay.webp": "ae2b280af5aee8277db58847e1d6a7e86cf373c30d5da238e4f896daedc664d4",
+    "images/artwork/sky.webp": "e90a486785c53186c161ba9b58e5140279bc5be4bc8b854b5a96c92c7bb2127b",
+    "images/artwork/title.webp": "c7adcf79efde2ad32a41d6f8c7f322fa04a1bb470e75866a55e50533fc6b1c41",
     "images/leaderboard-pastel-sand.webp": "fdb86e089193b93d759e42dd4305e2e4a6de02ac3fcdc99ae4507b55cc9ea949",
     "images/mode-redesign/level-card.svg": "9fbaf1f615435fc19f507b8874f9b1e4af297709f7620a5ef0d0ede6ab09ecb3",
     "images/mode-redesign/level-map.svg": "a14d4eac07528976767ed6f8ffaa0da54ac61350385b0ebfd8aa7f838fc95256",
@@ -95,6 +100,6 @@
     "images/ui-theme/mode-rainbow.svg": "6c79fcc915eae40d889d18c544713d0e1d38fde1112e229b74a8de73f45d75d6",
     "images/ui-theme/sand-dream-bg.svg": "723344115105b4edb374ad980f2ded6cf76938a3c95fdee32a5dc8b11ed16399",
     "images/ui-theme/sand-wave.svg": "8d93c5fbe0ad9537fd2937771ad842683c49a31f6ac9faab23fa437ce6e29048",
-    "index.html": "23a10b038b4161253c1c9bed07c2b3d4f80958a7c1daa19618ee5b20e471277d"
+    "index.html": "50d752393796e36e57a2431c5c86b6e5254f4d603059714e217c0b36d668d5dd"
   }
 }
